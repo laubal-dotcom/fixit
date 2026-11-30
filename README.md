@@ -1,5 +1,7 @@
 # 🔧 FixIt — Smart Facility Maintenance Management System
 
+**Live demo:** https://fixit-laubal.vercel.app
+
 Aplikasi web untuk mengelola laporan kerusakan fasilitas dan proses perbaikannya secara digital. Dibangun dengan **React + Vite + Tailwind CSS** di frontend dan **Supabase (PostgreSQL + Auth + Storage)** di backend.
 
 ## Fitur
