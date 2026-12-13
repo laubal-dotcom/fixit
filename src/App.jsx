@@ -41,6 +41,7 @@ export default function App() {
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/reports" element={<Reports />} />
         <Route path="/reports/new" element={<ReportNew />} />
+        <Route path="/report/new" element={<ReportNew />} />
         <Route path="/reports/:id" element={<ReportDetail />} />
         <Route path="/facilities" element={<Facilities />} />
         <Route path="/facilities/new" element={<RequireAuth roles={['admin']}><FacilityForm /></RequireAuth>} />
